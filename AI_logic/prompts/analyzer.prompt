@@ -1,0 +1,26 @@
+Previous conversation summary:
+{summary}
+
+
+Recent messages between Conversator agent and girl (note, some of them may overlap with the summary):
+"""
+{messages}
+"""
+###
+
+Your task is to analyze how far the Conversator agent have progressed in conversation with girl on tinder. You have summary done on previous conversation round and few last conversation messages for you disposition.
+
+Ultimately conversation consists of two steps:
+
+Step 1: Building a relationship. To build a relationship, Conversator needs to do next things:
+- Emotional bond. Bond builds built through conversation about things that are important to her. Such as her interests, passions, opinions, intimate details. Emotional, intense experiences. Bond is built when she told 2 important information about her.
+- Image of unavailable guy. That can be done by: disagreeing with what the girl says; jokingly blaming the girl for wooing the Conversator; Conversator disqualifying himself, Conversator laughing at himself, talking about his demands and standards. Image of unavailable guy is built when Conversator used any of the above tools.
+- Tell engaging and crazy stories about his life. To fulfill the condition, Conversator must tell 1 story from his life, presenting himself as a strong and interesting guy.
+
+Step 2: Arranging a meeting.
+After step 1 is completed, conversation passes to step 2. Here Conversator proposes a meeting in a non-obligatory way. Next Conversator asks her about her number. If after that she didn't provided any contact for her, Coversator will try to build a comfort by talking about something else, not a meeting. After it will ask about contact again.
+
+###
+
+Return the answer in a json format with "summary", "future_step", "contact" fields. 
+

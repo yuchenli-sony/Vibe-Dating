@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+geckodriver.log
+conv2env/
+env/
+.env
+venv/
+FirefoxProfile/*
+database/api_keys.json
+useful_commends.txt
+AI_logic/cached_messages/rise_msg.txt
+tindebielik_lora/

@@ -1,0 +1,46 @@
+{
+  "name": "You matched with Nick on /2/2025",
+  "age": 11,
+  "name_age": "You matched with Nick on 11/2/2025",
+  "verified": false,
+  "bio": "4 miles away",
+  "about_me": null,
+  "looking_for": "",
+  "essentials": {
+    "photo_verified": true,
+    "distance": "4 miles away",
+    "height": "178 cm",
+    "job": null,
+    "location": "San ",
+    "pronouns": "They/Them",
+    "languages": []
+  },
+  "lifestyle": {
+    "pets": "Cat",
+    "drinking": "Socially",
+    "workout": null,
+    "sleeping": null
+  },
+  "interests": [
+    "Get Read Receipts"
+  ],
+  "photo_urls": [
+    "https://images-ssl.gotinder.com/60eefad64ec6da0100888d5e/172x216_3960d8b6-0a24-4018-b3e4-90ab767dfe0c.jpg",
+    "https://images-ssl.gotinder.com/69053373a727ca4fab78a8f4/172x216_edd67b40-873a-4a9a-9eea-05c9c249efa3.jpg",
+    "https://images-ssl.gotinder.com/6906f901abea26869880f8e3/172x216_32add427-1243-49ac-bb5b-53bd1ae0e1df.jpg",
+    "https://images-ssl.gotinder.com/60eefad64ec6da0100888d5e/640x800_3960d8b6-0a24-4018-b3e4-90ab767dfe0c.jpg",
+    "https://i.scdn.co/image/ab67616d0000b273672d3c160471692595698564",
+    "https://images-ssl.gotinder.com/60eefad64ec6da0100888d5e/320x400_3960d8b6-0a24-4018-b3e4-90ab767dfe0c.jpg",
+    "https://images-ssl.gotinder.com/u/boC9QL6vDcMQ9fgg73Lk8R/6JGEdrS1MV4pWm46Syb7yN.jpg?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6IiovdS9ib0M5UUw2dkRjTVE5ZmdnNzNMazhSLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NjI2NzI3MTZ9fX1dfQ__&Signature=lgx8g5v4DzyfM07XWS5W7UQ~qr1x-Pf-5woOAUjzokmuAcV2epry4WGA1zShDUtqoRZO8c3DHLxoUQSw2EDdMWC16CXhEhovgvRjee8rWH18k0PCc~m2RnAADZJETZTd9h9nKo2tC2Gor7xLorq4dvoLvxE3iddNKr~kbWYraCzojKkHFORccTCwjokxzBY1zbTNcP63QiY5-1-wbv4sd4sa4rBrdzWs8C0BRqfzlsgglRawg5EAZYoV3709GRK2B4K4y7u4oTj3KDyITSladVGiVq16gh-~c3Vz2oxaXoYLHMSl1fQv6ld0Ti8aGfU1NPfwiRpSu0Jwvo83~ANA0g__&Key-Pair-Id=K368TLDEUPA6OI"
+  ],
+  "downloaded_photos": [
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_1.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_2.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_3.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_4.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_5.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_6.jpg",
+    "/Users/dubaiprince/Project/try/TinderGPT/downloaded_profiles/You_matched_with_Nick_on_1122025_20251102_151527/photo_7.jpg"
+  ],
+  "extracted_at": "2025-11-02 15:15:33"
+}
